@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defter Kafe – Gizlilik Politikası</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 18px 48px; line-height: 1.6; color: #2b2118; background: #fbf7f1; }
+  h1 { font-size: 1.6em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.15em; margin-top: 1.8em; }
+  .meta { color: #6b5b4b; font-size: 0.95em; }
+  a { color: #8a4b14; }
+</style>
+</head>
+<body>
+<h1>Defter Kafe – Gizlilik Politikası</h1>
+<p class="meta">Geliştirici: vurgunstudio<br>İletişim: <a href="mailto:vurgunstudio@gmail.com">vurgunstudio@gmail.com</a><br>Son güncelleme: 15 Aralık 2026</p>
+
+<p>Bu politika, vurgunstudio tarafından geliştirilen Defter Kafe mobil oyununun ("Oyun") kişisel verilerle ilgili uygulamalarını açıklar.</p>
+
+<h2>Toplanan veriler</h2>
+<p>Oyun hiçbir kişisel veri toplamaz, saklamaz, işlemez ve kimseyle paylaşmaz. Oyunda hesap, giriş ya da kayıt ekranı yoktur. Adınız, e-posta adresiniz, konumunuz, cihaz kimliğiniz veya rehberiniz gibi bilgilere erişilmez.</p>
+
+<h2>Cihazda saklanan bilgiler</h2>
+<p>Oyundaki ilerlemeniz (bulmaca sonuçları, yevmiye kayıtları, işletme modu verileri) ve ses ile titreşim ayarlarınız yalnızca kendi cihazınızda saklanır. Bu bilgiler hiçbir sunucuya gönderilmez ve size ait kişisel veri içermez. Oyunu kaldırdığınızda veya menüden "Yeni Oyun"u seçtiğinizde silinir.</p>
+
+<h2>Reklam, analiz ve üçüncü taraf hizmetler</h2>
+<p>Oyunda reklam, analiz, hata raporlama veya benzeri üçüncü taraf hizmetler (örneğin AdMob, Firebase) bulunmaz. Oyun internet üzerinden herhangi bir veri göndermez.</p>
+
+<h2>İzinler</h2>
+<p>Oyun, titreşim özelliği için yalnızca cihazın titreşim iznini kullanır. Titreşimi oyun menüsünden kapatabilirsiniz.</p>
+
+<h2>Çocuklar</h2>
+<p>Oyun çocuklardan veya herhangi bir kullanıcıdan kişisel veri toplamaz.</p>
+
+<h2>KVKK</h2>
+<p>Oyun kişisel veri işlemediği için 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında aydınlatma gerektiren bir veri işleme faaliyeti yoktur. Bize e-posta ile yazmanız hâlinde e-posta adresiniz ve mesajınız yalnızca size yanıt vermek amacıyla kullanılır ve üçüncü kişilerle paylaşılmaz.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse güncel hâli bu sayfada yayımlanır ve üstteki "Son güncelleme" tarihi değiştirilir.</p>
+
+<h2>İletişim</h2>
+<p>Sorularınız için: <a href="mailto:vurgunstudio@gmail.com">vurgunstudio@gmail.com</a></p>
+</body>
+</html>
